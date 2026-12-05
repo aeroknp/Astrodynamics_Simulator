@@ -2,8 +2,8 @@
 #
 import numpy as np
 from Core import integrators
-from Satelite_Module import system 
-from Satelite_Module import plots
+from Satellite_Module import system 
+from Satellite_Module import plots
 import thruster
 from controller import controller
 from Core import constants as cons
